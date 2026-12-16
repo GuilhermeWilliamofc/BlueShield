@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BlueShield</string>
+    
+    <!-- Main Screen -->
+    <string name="filter_toggle_title">Filtro de Luz Azul</string>
+    <string name="filter_toggle_description">Proteção contra cansaço visual</string>
+    <string name="filter_active">Filtro Ativo</string>
+    <string name="filter_inactive">Filtro Inativo</string>
+    
+    <!-- Presets -->
+    <string name="presets_title">Modos de Luz Confortável</string>
+    <string name="preset_moon">Modo Lua</string>
+    <string name="preset_moon_desc">Azul suave noturno</string>
+    <string name="preset_moon_temp">3400K · Equilibrado</string>
+    
+    <string name="preset_candle">Modo Vela</string>
+    <string name="preset_candle_desc">Âmbar cintilante</string>
+    <string name="preset_candle_temp">2200K · Relax total</string>
+    
+    <string name="preset_sunset">Pôr do Sol</string>
+    <string name="preset_sunset_desc">Laranja acolhedor</string>
+    <string name="preset_sunset_temp">2800K · Fim de tarde</string>
+    
+    <string name="preset_lamp">Lâmpada</string>
+    <string name="preset_lamp_desc">Amarelo suave</string>
+    <string name="preset_lamp_temp">4000K · Produtivo</string>
+    
+    <string name="preset_reading">Leitura Profunda</string>
+    <string name="preset_reading_desc">Espectro avermelhado zero impacto na melatonina</string>
+    <string name="preset_reading_temp">1200K · Anti-Insônia</string>
+    
+    <!-- Settings -->
+    <string name="temperature_title">Temperatura de Cor</string>
+    <string name="temperature_desc">Tons mais baixos bloqueiam até 98% da luz azul</string>
+    <string name="temperature_value">%d K</string>
+    
+    <string name="intensity_title">Intensidade do Filtro</string>
+    <string name="intensity_desc">Controla a força do filtro aplicado</string>
+    <string name="intensity_value">%d%%</string>
+    
+    <string name="dimming_title">Atenuação de Brilho</string>
+    <string name="dimming_desc">Permite escurecer além do limite padrão do aparelho</string>
+    <string name="dimming_value">%d%%</string>
+    
+    <!-- Service -->
+    <string name="service_notification_title">BlueShield Ativo</string>
+    <string name="service_notification_desc">Filtro de luz azul protegendo seus olhos</string>
+    <string name="service_notification_action_stop">Desativar</string>
+    <string name="service_notification_channel_name">Filtro de Luz Azul</string>
+    <string name="service_notification_channel_desc">Notificação persistente do filtro</string>
+    
+    <!-- Permissions -->
+    <string name="permission_overlay_title">Permissão Necessária</string>
+    <string name="permission_overlay_desc">O BlueShield precisa de permissão para sobrepor outras aplicações. Esta é a única permissão necessária para o filtro funcionar.</string>
+    <string name="permission_grant">Conceder Permissão</string>
+    <string name="permission_cancel">Cancelar</string>
+    
+    <!-- Health Tips -->
+    <string name="tip_title">Regra 20-20-20</string>
+    <string name="tip_desc">A cada 20 minutos de tela, olhe para algo a 6 metros de distância por 20 segundos para descansar seus músculos oculares!</string>
+    
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_desc">Permite ao BlueShield aplicar o filtro de luz azul sobre toda a tela com resposta total ao toque em outros aplicativos (Android 12+).</string>
+    <string name="accessibility_card_title">Acessibilidade Necessária (Android 12+)</string>
+    <string name="accessibility_card_desc">No Android 12 ou superior, o sistema exige permissão de acessibilidade para que a tela continue respondendo aos toques fora deste app.</string>
+    <string name="accessibility_btn_enable">Ativar em Acessibilidade</string>
+    <string name="accessibility_status_active">✓ Acessibilidade Ativa (Toque Total)</string>
+    
+    <!-- Xiaomi / Battery Protection -->
+    <string name="xiaomi_card_title">Proteção contra Encerramento (Redmi/Xiaomi)</string>
+    <string name="xiaomi_card_desc">Para evitar que o sistema encerre o filtro sozinho após algumas horas, configure estas duas opções:</string>
+    <string name="xiaomi_btn_autostart">1. Início Automático (Permitir)</string>
+    <string name="xiaomi_btn_battery">2. Bateria (Sem Restrições)</string>
+    
+    <!-- Botões gerais -->
+    <string name="test_filter">Testar Filtro</string>
+    <string name="apply_preset">Aplicar</string>
+    <string name="close">Fechar</string>
+
+    <!-- Configurações avançadas -->
+    <string name="settings_title">Configurações</string>
+    <string name="shake_failsafe_title">Failsafe de chacoalhada</string>
+    <string name="shake_failsafe_desc">Chacoalhe firme o celular para desligar o filtro instantaneamente</string>
+
+    <!-- Agendamento -->
+    <string name="schedule_title">Agendamento automático</string>
+    <string name="schedule_desc">Liga e desliga o filtro em horários fixos</string>
+    <string name="schedule_start_label">🌙 Ligar às</string>
+    <string name="schedule_end_label">☀️ Desligar às</string>
+    <string name="schedule_summary">O filtro liga às %1$s e desliga às %2$s automaticamente.</string>
+
+    <!-- Presets personalizados -->
+    <string name="custom_presets_title">Meus Presets</string>
+    <string name="save_preset_title">Salvar preset</string>
+    <string name="save_preset_desc">As configurações atuais (temperatura, intensidade e atenuação) serão salvas.</string>
+    <string name="save_preset_name_hint">Nome do preset</string>
+    <string name="save_btn">Salvar</string>
+    <string name="cancel_btn">Cancelar</string>
+    <string name="save_current">+ Salvar atual</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Design system colors inspired by the Stitch reference -->
+    <color name="surface">#0f0b3c</color>
+    <color name="surface_dim">#0f0b3c</color>
+    <color name="surface_bright">#363364</color>
+    <color name="surface_container_lowest">#0a0538</color>
+    <color name="surface_container_low">#181445</color>
+    <color name="surface_container">#1c1949</color>
+    <color name="surface_container_high">#262454</color>
+    <color name="surface_container_highest">#312f5f</color>
+    
+    <color name="on_surface">#e3dfff</color>
+    <color name="on_surface_variant">#d8c3ad</color>
+    <color name="inverse_surface">#e3dfff</color>
+    
+    <color name="primary">#ffc174</color>
+    <color name="on_primary">#472a00</color>
+    <color name="primary_container">#f59e0b</color>
+    
+    <color name="secondary">#4edea3</color>
+    <color name="on_secondary">#003824</color>
+    <color name="secondary_container">#00a572</color>
+    
+    <color name="tertiary">#f5c80c</color>
+    <color name="on_tertiary">#3c2f00</color>
+    <color name="tertiary_container">#d5ad00</color>
+    
+    <color name="error">#ffb4ab</color>
+    <color name="on_error">#690005</color>
+    
+    <color name="outline">#a08e7a</color>
+    
+    <!-- Filter overlay colors (transparent) -->
+    <color name="filter_overlay_base">#80FF8800</color>
+</resources>
