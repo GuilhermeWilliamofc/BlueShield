@@ -3,7 +3,7 @@
   
   # BlueShield - Filtro de Luz Azul
   
-  <p>Aplicativo Android moderno e eficiente para filtrar luz azul, desenvolvido do zero para resolver problemas de persistência em dispositivos com MIUI e garantir experiência fluida sem anúncios.</p>
+  <p>Aplicativo Android moderno e eficiente para filtrar luz azul, desenvolvido do zero para oferecer uma experiência fluida, privada e sem anúncios.</p>
   
   ![Android](https://img.shields.io/badge/Android-6.0%2B-green?logo=android)
   ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-purple?logo=kotlin)
@@ -32,7 +32,6 @@
 
 - **100% Offline**: Funciona completamente sem conexão à internet
 - **Sem Anúncios**: Zero publicidade, 100% focado em proteger seus olhos
-- **Persistência Confiável**: Funciona perfeitamente no Redmi Note 10 e outros dispositivos MIUI
 - **Interface Moderna**: Design inspirado no Duolingo com Material Design 3
 - **Presets Inteligentes**: 5 modos predefinidos baseados em temperatura de cor (Kelvin)
 - **Controle Preciso**: Ajuste temperatura, intensidade e atenuação (dimming) separadamente
@@ -51,29 +50,22 @@ O BlueShield é totalmente offline:
 
 ## 🔧 Arquitetura Técnica
 
-### Solução para o Problema de Persistência
+O BlueShield usa uma arquitetura híbrida moderna:
 
-O aplicativo original usava **Serviço de Acessibilidade**, que a MIUI mata constantemente. O BlueShield usa uma arquitetura híbrida moderna:
-
-1. **AccessibilityService + Foreground Service**
-   - Usa `TYPE_ACCESSIBILITY_OVERLAY` no Android 12+ para evitar bloqueio de toques
-   - Foreground Service com notificação persistente garante alta prioridade
-   - `START_STICKY` garante reinício automático se morto pelo sistema
-
-2. **WindowManager Overlay de Duas Camadas**
+1. **WindowManager Overlay de Duas Camadas**
    - Camada 1: Filtro de luz azul (temperatura de cor em Kelvin)
    - Camada 2: Atenuação (dimming) para reduzir brilho geral
    - Overlay não intercepta toques (`FLAG_NOT_TOUCHABLE`)
 
-3. **WorkManager** para monitoramento
+2. **WorkManager** para monitoramento
    - Verifica periodicamente se o filtro deve estar ativo
    - Reinicia automaticamente se necessário
 
-4. **AlarmManager** para agendamento
+3. **AlarmManager** para agendamento
    - Alarmes exatos para ativar/desativar em horários específicos
    - Suporte a ritmo circadiano (baseado no pôr do sol)
 
-5. **BroadcastReceiver** para boot
+4. **BroadcastReceiver** para boot
    - Inicia automaticamente ao ligar o dispositivo (se configurado)
 
 ### Stack Tecnológico
@@ -175,7 +167,7 @@ Permissões automáticas (não requerem aprovação do usuário):
 - `RECEIVE_BOOT_COMPLETED`: Para iniciar ao ligar o dispositivo
 - `WAKE_LOCK`: Para garantir que o serviço não seja morto
 - `POST_NOTIFICATIONS`: Para notificação persistente do filtro
-- `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS`: Evita encerramento na MIUI
+- `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS`: Evita encerramento pelo sistema
 - `SCHEDULE_EXACT_ALARM`: Para agendamento preciso de ativação/desativação
 
 ## 📖 Instruções de Uso
@@ -207,35 +199,6 @@ Permissões automáticas (não requerem aprovação do usuário):
    - **Ritmo Circadiano**: Ativa automaticamente ao pôr do sol
    - **Agendamento Manual**: Configure horários específicos
 3. Toque nos botões "Ligar" e "Desligar" para ajustar os horários
-
-### Redmi Note 10 / MIUI
-
-Para garantir funcionamento perfeito na MIUI:
-
-1. **Configurações** → **Aplicativos** → **Gerenciar aplicativos**
-2. Encontre **BlueShield**
-3. **Economia de bateria** → Selecione **Sem restrições**
-4. **Iniciar automaticamente** → Ative
-5. **Configurações** → **Apps** → **Permissões** → **Iniciar automaticamente** → Ative BlueShield
-
-Isso impede que a MIUI mate o processo em segundo plano.
-
-## 🆚 Comparação com o Original
-
-| Característica | Original | BlueShield |
-|---------------|----------|------------|
-| Anúncios | ✅ Sim | ❌ Não |
-| Conexão à Internet | 🌐 Necessária (ads) | ⚡ 100% Offline |
-| Permissão Acessibilidade | ✅ Requerida (mal usada) | ✅ Usada corretamente (só overlay) |
-| Reativação diária | ✅ Necessária na MIUI | ❌ Desnecessária |
-| Overlay persistente | ❌ Instável | ✅ Estável |
-| Toques funcionam (Android 12+) | ❌ Bloqueados | ✅ Sempre funcionam |
-| Interface moderna | ❌ Antiga | ✅ Material Design 3 |
-| Presets inteligentes | ❌ Limitados | ✅ 5 fixos + personalizados ilimitados |
-| Agendamento | ⚠️ Básico | ✅ Ritmo circadiano + manual |
-| Fail-safe de emergência | ❌ Não tem | ✅ Chacoalhar para desativar |
-| Dicas de saúde | ❌ Não tem | ✅ Tela dedicada |
-| Mascotes | ❌ Não tem | ✅ Estados em cada tela |
 
 ## 🛠️ Estrutura do Projeto
 
@@ -338,13 +301,6 @@ BlueShield/
 - Vá em Configurações → Acessibilidade → BlueShield → Ative o serviço
 - O app usa `TYPE_ACCESSIBILITY_OVERLAY` para evitar o bloqueio de toques
 
-### O filtro desaparece após algum tempo (MIUI)
-
-1. Configurações → Bateria → BlueShield → Selecione "Sem restrições"
-2. Configurações → Apps → BlueShield → Iniciar automaticamente → Ative
-3. Configurações → Apps → BlueShield → Economia de bateria → Sem restrições
-4. Remova o app das listas de limpeza automática da MIUI
-
 ### A cor do filtro não está correta
 
 1. Ajuste a temperatura (Kelvin): valores mais baixos = mais âmbar/vermelho
@@ -385,16 +341,6 @@ Consulte `DESIGN.md` para o sistema de design completo.
 
 Este projeto é distribuído sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
 
-Desenvolvido como uma alternativa pessoal ao aplicativo original "Night Mode - Blue Light Filter".
-
-## 🙏 Créditos
-
-- **Design**: Inspirado no Duolingo UX Reference
-- **Paleta de Cores**: Adaptada do Google Stitch
-- **Arquitetura**: Solução própria para problemas de persistência na MIUI
-- **Mascotes**: Nuvens customizadas em diferentes estados emocionais
-- Desenvolvido para resolver problemas reais de usuários frustrados com anúncios e instabilidade
-
 ## 📧 Suporte
 
 Para problemas ou dúvidas:
@@ -419,5 +365,5 @@ Possíveis melhorias futuras:
 **Versão**: 1.0.0  
 **Última atualização**: Dezembro 2026  
 **Compatibilidade**: Android 6.0+ (API 23+)  
-**Tamanho do APK**: ~8 MB  
+**Tamanho do APK**: ~11,6 MB 
 **Offline**: ✅ 100% funcional sem internet
