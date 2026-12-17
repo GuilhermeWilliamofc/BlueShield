@@ -32,7 +32,6 @@
 
 - **100% Offline**: Funciona completamente sem conexão à internet
 - **Sem Anúncios**: Zero publicidade, 100% focado em proteger seus olhos
-- **Interface Moderna**: Design inspirado no Duolingo com Material Design 3
 - **Presets Inteligentes**: 5 modos predefinidos baseados em temperatura de cor (Kelvin)
 - **Controle Preciso**: Ajuste temperatura, intensidade e atenuação (dimming) separadamente
 - **Agendamento Automático**: Ritmo circadiano e agendamento manual personalizado
@@ -50,7 +49,7 @@ O BlueShield é totalmente offline:
 
 ## 🔧 Arquitetura Técnica
 
-O BlueShield usa uma arquitetura híbrida moderna:
+O BlueShield usa uma arquitetura híbrida:
 
 1. **WindowManager Overlay de Duas Camadas**
    - Camada 1: Filtro de luz azul (temperatura de cor em Kelvin)
@@ -96,17 +95,11 @@ O BlueShield usa uma arquitetura híbrida moderna:
 - **TimePicker Customizado**: Interface intuitiva para selecionar horários
 
 ### Tela de Dicas de Saúde
-- **Regra 20-20-20**: Descanso periódico para os olhos
-- **Luz Azul e Melatonina**: Entenda os efeitos no sono
-- **Distância Ideal**: Recomendações ergonômicas
-- **Iluminação Ambiente**: Melhores práticas
-- **Lembrete de Piscar**: Evite olhos secos
-- **Rotina de Sono**: Dicas para melhor descanso
+- Dicas para melhor descanso
 
 ### Recursos Avançados
 - **Fail-safe por Hardware**: Chacoalhe o dispositivo com firmeza para desativar o filtro em emergências
 - **Notificação Persistente**: Controle rápido do filtro na barra de notificações
-- **Mascotes Animados**: Feedback visual amigável em cada tela
 
 ## 📱 Presets Disponíveis
 
@@ -226,7 +219,7 @@ BlueShield/
 │   │   │   └── ui/
 │   │   │       ├── MainViewModel.kt                # ViewModel principal
 │   │   │       ├── screen/
-│   │   │       │   ├── SplashScreen.kt             # Tela splash com mascote
+│   │   │       │   ├── SplashScreen.kt             # Tela splash
 │   │   │       │   ├── MainScreen.kt               # Tela principal com filtro
 │   │   │       │   ├── ScheduleScreen.kt           # Tela de agendamento
 │   │   │       │   └── SleepTipsScreen.kt          # Tela de dicas de saúde
@@ -324,46 +317,3 @@ BlueShield/
 - Permissão de Acessibilidade (para overlay privilegiado)
 - ~15 MB de espaço de armazenamento
 - Nenhuma conexão à internet necessária
-
-## 🎨 Design
-
-O BlueShield segue princípios de design modernos:
-- **Paleta Dark**: Otimizada para uso noturno (#0F0D2B como base)
-- **Tipografia**: DIN Round (700/800) para consistência
-- **Componentes**: Material Design 3 adaptado ao tema escuro
-- **Mascotes**: Estados visuais em cada tela (feliz, dormindo, inteligente)
-- **Ícones**: 30+ ícones vetoriais customizados
-- **Feedback Visual**: Badges, gradientes, e animações sutis
-
-Consulte `DESIGN.md` para o sistema de design completo.
-
-## 📝 Licença
-
-Este projeto é distribuído sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
-
-## 📧 Suporte
-
-Para problemas ou dúvidas:
-- Consulte a seção "Solução de Problemas" acima
-- Veja `ARCHITECTURE.md` para detalhes técnicos
-- Veja `DESIGN.md` para sistema de design
-- O código possui comentários inline explicativos
-
-## 🔮 Roadmap Futuro
-
-Possíveis melhorias futuras:
-- [ ] Widget para homescreen
-- [ ] Shortcuts dinâmicos para presets
-- [ ] Integração com modo "Não Perturbe"
-- [ ] Estatísticas de uso do filtro
-- [ ] Temas alternativos (light mode para o app)
-- [ ] Suporte a tablets e telas dobráveis
-- [ ] Backup e restauração de configurações
-
----
-
-**Versão**: 1.0.0  
-**Última atualização**: Dezembro 2026  
-**Compatibilidade**: Android 6.0+ (API 23+)  
-**Tamanho do APK**: ~11,6 MB 
-**Offline**: ✅ 100% funcional sem internet
